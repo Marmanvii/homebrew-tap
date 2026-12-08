@@ -8,7 +8,7 @@ cask "stt-bridge" do
   homepage "https://github.com/Marmanvii/stt-bridge"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "STT-Bridge.app"
 
