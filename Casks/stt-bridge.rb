@@ -1,6 +1,6 @@
 cask "stt-bridge" do
-  version "0.1.10"
-  sha256 "2b38d9081914c3f9d95ac5f17b38d448e1e3a089e5af328b2e17d0d3eb9b4191"
+  version "0.1.11"
+  sha256 "d39547cfc93ae013bf5032105ebef9fc949a6a53f3b0f013a6d604cad07909e6"
 
   url "https://github.com/Marmanvii/stt-bridge/releases/download/v#{version}/STT-Bridge-macos-arm64.zip"
   name "STT Bridge"
