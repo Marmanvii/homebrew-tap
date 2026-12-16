@@ -1,6 +1,6 @@
 cask "tenca" do
-  version "0.6.4"
-  sha256 "0e1ea91314b879620e968a5047888631cdc57d885e5e078781c32e1a8cce5a9f"
+  version "0.6.5"
+  sha256 "9ced21e0c703e20e2c21025426433bd9c70127b341d99b8e49efc024f19e3248"
 
   url "https://github.com/Marmanvii/tenca/releases/download/v#{version}/Tenca-macos-arm64.zip"
   name "Tenca"
